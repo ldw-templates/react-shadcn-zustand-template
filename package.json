@@ -5,8 +5,10 @@
   "scripts": {
     "build": "react-router build",
     "dev": "react-router dev",
-    "start": "react-router-serve ./build/server/index.js",
-    "typecheck": "react-router typegen && tsc"
+    "start": "npx serve build/client",
+    "typecheck": "react-router typegen && tsc",
+    "lingui:extract": "lingui extract",
+    "lingui:compile": "lingui compile"
   },
   "dependencies": {
     "@base-ui/react": "^1.4.0",
@@ -19,6 +21,7 @@
     "clsx": "^2.1.1",
     "isbot": "^5.1.36",
     "lucide-react": "^1.8.0",
+    "make-plural": "^8.1.0",
     "react": "^19.2.4",
     "react-dom": "^19.2.4",
     "react-router": "7.14.0",
@@ -28,8 +31,11 @@
     "zustand": "^5.0.12"
   },
   "devDependencies": {
+    "@babel/preset-typescript": "^7.28.5",
+    "@lingui/babel-plugin-lingui-macro": "^5.9.5",
     "@lingui/cli": "^5.9.5",
     "@lingui/macro": "^5.9.5",
+    "@lingui/swc-plugin": "^5.11.0",
     "@lingui/vite-plugin": "^5.9.5",
     "@react-router/dev": "7.14.0",
     "@tailwindcss/vite": "^4.2.2",
@@ -39,6 +45,7 @@
     "tailwindcss": "^4.2.2",
     "typescript": "^5.9.3",
     "vite": "^8.0.3",
+    "vite-plugin-babel": "^1.6.0",
     "vite-tsconfig-paths": "^6.1.1"
   }
 }

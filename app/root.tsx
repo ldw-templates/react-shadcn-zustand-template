@@ -6,6 +6,11 @@ import {
   Scripts,
   ScrollRestoration,
 } from "react-router";
+import { useEffect, useState } from "react";
+import { I18nProvider } from "@lingui/react";
+import { i18n } from "@lingui/core";
+import { ThemeProvider } from "./components/theme-provider";
+import { dynamicActivate, defaultLocale } from "./lib/i18n";
 
 import type { Route } from "./+types/root";
 import "./app.css";
@@ -25,7 +30,7 @@ export const links: Route.LinksFunction = () => [
 
 export function Layout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en">
+    <html lang="en" suppressHydrationWarning>
       <head>
         <meta charSet="utf-8" />
         <meta name="viewport" content="width=device-width, initial-scale=1" />
@@ -33,7 +38,9 @@ export function Layout({ children }: { children: React.ReactNode }) {
         <Links />
       </head>
       <body>
-        {children}
+        <ThemeProvider defaultTheme="system" storageKey="vite-ui-theme">
+          {children}
+        </ThemeProvider>
         <ScrollRestoration />
         <Scripts />
       </body>
@@ -42,7 +49,23 @@ export function Layout({ children }: { children: React.ReactNode }) {
 }
 
 export default function App() {
-  return <Outlet />;
+  const [isLoaded, setIsLoaded] = useState(false);
+
+  useEffect(() => {
+    // Load default or saved language
+    const savedLang = localStorage.getItem("lang") || defaultLocale;
+    dynamicActivate(savedLang).then(() => setIsLoaded(true));
+  }, []);
+
+  if (!isLoaded) {
+    return null; // Or a loading spinner
+  }
+
+  return (
+    <I18nProvider i18n={i18n}>
+      <Outlet />
+    </I18nProvider>
+  );
 }
 
 export function ErrorBoundary({ error }: Route.ErrorBoundaryProps) {

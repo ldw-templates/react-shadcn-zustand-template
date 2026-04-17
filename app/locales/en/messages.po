@@ -1,0 +1,108 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: \n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language: \n"
+"Language-Team: \n"
+"Content-Type: \n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#: app/components/demo-card/header.tsx:15
+msgid "A modern, production-ready SPA template featuring React Router v7, Tailwind v4, LinguiJS, and Zustand."
+msgstr "A modern, production-ready SPA template featuring React Router v7, Tailwind v4, LinguiJS, and Zustand."
+
+#: app/components/demo-card/features.tsx:25
+msgid "Beautifully designed components by shadcn/ui."
+msgstr "Beautifully designed components by shadcn/ui."
+
+#: app/components/demo-card/creator.tsx:17
+#~ msgid "Building modern developer tools."
+#~ msgstr "Building modern developer tools."
+
+#: app/components/demo-card/creator.tsx:10
+msgid "Creator"
+msgstr "Creator"
+
+#: app/components/demo-card/features.tsx:10
+msgid "Dark mode ready with custom provider and Tailwind."
+msgstr "Dark mode ready with custom provider and Tailwind."
+
+#: app/components/demo-card/creator.tsx:28
+msgid "Developer Tools"
+msgstr "Developer Tools"
+
+#: app/components/demo-card/features.tsx:30
+msgid "End-to-end type safety out of the box."
+msgstr "End-to-end type safety out of the box."
+
+#: app/components/demo-card/features.tsx:15
+msgid "Fast translations powered by LinguiJS macros."
+msgstr "Fast translations powered by LinguiJS macros."
+
+#: app/components/demo-card/features.tsx:42
+msgid "Features"
+msgstr "Features"
+
+#: app/components/demo-card/creator.tsx:53
+msgid "GitHub"
+msgstr "GitHub"
+
+#: app/components/demo-card/creator.tsx:41
+msgid "Homepage"
+msgstr "Homepage"
+
+#: app/components/demo-card/features.tsx:14
+msgid "i18n"
+msgstr "i18n"
+
+#: app/components/demo-card/counter.tsx:14
+msgid "Pure CSR global state management"
+msgstr "Pure CSR global state management"
+
+#: app/components/demo-card/features.tsx:35
+msgid "Rapid styling with the latest v4 engine."
+msgstr "Rapid styling with the latest v4 engine."
+
+#: app/components/demo-card/creator.tsx:65
+msgid "Repository"
+msgstr "Repository"
+
+#: app/components/demo-card/features.tsx:20
+msgid "Simplified global state management with Zustand 5."
+msgstr "Simplified global state management with Zustand 5."
+
+#: app/components/demo-card/features.tsx:19
+msgid "State"
+msgstr "State"
+
+#: app/components/demo-card/features.tsx:34
+msgid "Tailwind CSS"
+msgstr "Tailwind CSS"
+
+#: app/components/demo-card/header.tsx:12
+msgid "The perfect foundation for your next CSR project."
+msgstr "The perfect foundation for your next CSR project."
+
+#: app/components/demo-card/features.tsx:9
+msgid "Theming"
+msgstr "Theming"
+
+#: app/components/demo-card/counter.tsx:30
+msgid "This counter demonstrates Zustand state management with proper CSR architecture and global store isolation."
+msgstr "This counter demonstrates Zustand state management with proper CSR architecture and global store isolation."
+
+#: app/components/demo-card/features.tsx:29
+msgid "TypeScript"
+msgstr "TypeScript"
+
+#: app/components/demo-card/features.tsx:24
+msgid "UI"
+msgstr "UI"
+
+#: app/components/demo-card/counter.tsx:13
+msgid "Zustand Counter"
+msgstr "Zustand Counter"

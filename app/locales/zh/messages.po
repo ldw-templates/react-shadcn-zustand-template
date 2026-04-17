@@ -1,0 +1,104 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: \n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language: zh\n"
+"Language-Team: \n"
+"Content-Type: \n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#: app/components/demo-card/header.tsx:15
+msgid "A modern, production-ready SPA template featuring React Router v7, Tailwind v4, LinguiJS, and Zustand."
+msgstr "基于 React Router v7、Tailwind v4、LinguiJS 和 Zustand 打造的现代化、开箱即用的 SPA 模板。"
+
+#: app/components/demo-card/features.tsx:25
+msgid "Beautifully designed components by shadcn/ui."
+msgstr "基于 shadcn/ui 的精美组件设计。"
+
+#: app/components/demo-card/creator.tsx:10
+msgid "Creator"
+msgstr "关于作者"
+
+#: app/components/demo-card/features.tsx:10
+msgid "Dark mode ready with custom provider and Tailwind."
+msgstr "开箱即用的暗/浅色主题，搭配自定义 Provider 和 Tailwind。"
+
+#: app/components/demo-card/creator.tsx:28
+msgid "Developer Tools"
+msgstr "全栈工程师"
+
+#: app/components/demo-card/features.tsx:30
+msgid "End-to-end type safety out of the box."
+msgstr "提供开箱即用的端到端类型安全。"
+
+#: app/components/demo-card/features.tsx:15
+msgid "Fast translations powered by LinguiJS macros."
+msgstr "由 LinguiJS 宏驱动的极速国际化支持。"
+
+#: app/components/demo-card/features.tsx:42
+msgid "Features"
+msgstr "包含功能"
+
+#: app/components/demo-card/creator.tsx:53
+msgid "GitHub"
+msgstr "GitHub 主页"
+
+#: app/components/demo-card/creator.tsx:41
+msgid "Homepage"
+msgstr "个人主页"
+
+#: app/components/demo-card/features.tsx:14
+msgid "i18n"
+msgstr "基于 LinguiJS 的极速国际化支持"
+
+#: app/components/demo-card/counter.tsx:14
+msgid "Pure CSR global state management"
+msgstr "测试状态管理功能："
+
+#: app/components/demo-card/features.tsx:35
+msgid "Rapid styling with the latest v4 engine."
+msgstr "Tailwind CSS 样式"
+
+#: app/components/demo-card/creator.tsx:65
+msgid "Repository"
+msgstr "项目地址"
+
+#: app/components/demo-card/features.tsx:20
+msgid "Simplified global state management with Zustand 5."
+msgstr "Zustand 状态管理"
+
+#: app/components/demo-card/features.tsx:19
+msgid "State"
+msgstr "状态管理"
+
+#: app/components/demo-card/features.tsx:34
+msgid "Tailwind CSS"
+msgstr "Tailwind CSS"
+
+#: app/components/demo-card/header.tsx:12
+msgid "The perfect foundation for your next CSR project."
+msgstr "为你下一个纯客户端 (CSR) 项目提供完美的基石。"
+
+#: app/components/demo-card/features.tsx:9
+msgid "Theming"
+msgstr "基于自定义 Provider 的深色/浅色主题"
+
+#: app/components/demo-card/counter.tsx:30
+msgid "This counter demonstrates Zustand state management with proper CSR architecture and global store isolation."
+msgstr "此计数器演示了如何在 CSR 架构中通过 Zustand 实现全局状态管理隔离。"
+
+#: app/components/demo-card/features.tsx:29
+msgid "TypeScript"
+msgstr "TypeScript 支持"
+
+#: app/components/demo-card/features.tsx:24
+msgid "UI"
+msgstr "shadcn/ui 组件库"
+
+#: app/components/demo-card/counter.tsx:13
+msgid "Zustand Counter"
+msgstr "Zustand 状态管理演示"
